@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="min-h-screen flex justify-center items-center p-4 bg-gradient-to-br from-blue-400 to-indigo-600">
+    <div class="bg-white w-full  p-5 rounded-2xl shadow-2xl text-center max-w-md">
+    <h1 class="text-2xl text-gray-800 font-bold mb-5">⛅Weather Validation</h1>
+<div class="flex gap-2 mb-6">
+    <input type="text" class="flex-1 rounded-lg border border-gray-500 p-2 focus: ring-2 focus:outline-none focus:ring-blue-400" id="cityInput" class="block" placeholder="Enter City Name" required/>
+    <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition" onclick="getWeather()">Get Weather</button>
+</div>
+    <h2 class="mb-6 text-gray-700 text-lg font-medium" id="currentWeather"></h2>
+    <div id="forecast" class="grid grid-cols-3 md:grid-cols-2 gap-2"></div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
